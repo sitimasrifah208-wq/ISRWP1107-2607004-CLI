@@ -1,7 +1,7 @@
 # Praktikum CLI ISRWP1107 
 Nama: Siti Masrifah 
 NIM: 2607004 
-Kelas: A 
+Kelas: Sisfo A 
 ## Tujuan 
 Menggunakan CLI untuk operasi berkas dan navigasi. 
 ## Struktur Folder 
